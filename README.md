@@ -1,25 +1,69 @@
-# Retail Sales Performance & Customer Analysis (SQL)
+# 📊 Retail Sales Performance & Customer Analysis (SQL)
 
-An end-to-end SQL analysis project exploring monthly revenue trends, product category profitability, customer retention, and regional performance using relational tables.
+A structured SQL analytics project that transforms transactional retail tables into clear revenue trends, category margins, retention splits, and regional rankings.
 
-## Objective
-Answer core business questions for a retail store dataset:
-- How are monthly revenue and order volumes trending over time?
-- Which product categories drive the highest revenue and gross profit margin?
-- What percentage of customers are repeat buyers versus one-time buyers?
-- How do regions rank in total sales performance?
+---
 
-## Schema Assumed
-- `orders` (`order_id`, `customer_id`, `order_date`, `order_status`)
-- `order_items` (`order_id`, `product_id`, `quantity`, `unit_price`)
-- `products` (`product_id`, `category`, `cost_price`)
-- `customers` (`customer_id`, `region`)
+## ⚠️ Note
+This repository includes SQL scripts and documentation for portfolio demonstration purposes. No proprietary company data is included.
 
-## Key SQL Concepts Used
-- **Joins & Filtering:** Combining transactional and dimension tables while filtering for completed orders
-- **CTEs (`WITH`):** Structuring multi-step aggregations for category margins and customer order counts
-- **Window Functions:** `RANK()` for regional performance ranking and `SUM() OVER ()` for retention share percentage
-- **Conditional Logic:** `CASE WHEN` statements to segment repeat vs. one-time buyers
+---
 
-## File Included
-- `sales_analysis.sql` — All analytical queries organized by business question
+## 📌 Overview
+Retail teams often struggle to separate order volume from true profitability when sales records span multiple categories, regions, and statuses.
+
+This project builds a clean SQL query set to:
+- Track **completed order volume and revenue** over time
+- Measure **product category profitability and margin share**
+- Separate **repeat buyers from one-time buyers**
+- Rank **regional revenue performance**
+
+---
+
+## 🚀 Key Highlights
+- Filtered transactional records to **completed orders** for accurate reporting
+- Built **CTEs** for multi-step category margin and customer frequency logic
+- Used **window functions** (`RANK()`, `SUM() OVER ()`) for rankings and share splits
+- Applied **conditional segmentation** (`CASE WHEN`) for buyer retention analysis
+
+---
+
+## 🏗️ SQL Components
+- **Joins & Filtering:** `orders`, `order_items`, `products`, `customers`
+- **CTEs (`WITH`):** `category_sales`, `customer_orders`
+- **Window Functions:** Regional revenue ranking and customer share percentage
+- **Aggregations:** Monthly rollups, gross profit, and margin calculations
+
+---
+
+## 📊 Analysis Covered
+- **Revenue Analysis:** Monthly order counts and total revenue
+- **Product & Margin Analysis:** Top 5 categories by revenue and gross profit margin %
+- **Customer Retention:** Repeat vs. one-time buyer breakdown
+- **Regional Analysis:** Region-wise revenue ranking
+
+---
+
+## 🛠️ Tools & Technologies
+- SQL (Joins, CTEs, Window Functions, Aggregations)
+- Relational Data Modeling (Fact & Dimension Tables)
+- Business Data Analysis
+
+---
+
+## 🎯 Business Problem
+Raw order tables do not directly answer which categories protect margins, which regions lead sales, or how reliant revenue is on repeat customers. This project structures those answers into repeatable queries.
+
+---
+
+## 💡 Business Recommendations
+- Prioritize high-margin categories in promotions and inventory planning
+- Build retention campaigns targeting one-time buyers to convert them into repeat orders
+- Review lower-ranked regions for pricing, fulfillment, or channel gaps
+
+---
+
+## 📬 Contact
+**Praveen Kumar Singh**  
+📍 Bengaluru, India  
+💻 GitHub: https://github.com/PK-Singh-Insights
